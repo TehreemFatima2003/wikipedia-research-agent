@@ -1,0 +1,9 @@
+langgraph>=1.0,<2
+langchain-core>=1.0,<2
+langchain-groq>=1.0,<2
+requests
+python-dotenv
+matplotlib
+python-docx
+pytest
+jupyter
